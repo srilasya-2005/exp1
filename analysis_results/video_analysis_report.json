@@ -1,0 +1,125 @@
+{
+  "analysis_date": "2025-08-31T00:28:24.482230",
+  "video_path": "Video.mp4",
+  "analysis_time_seconds": 2.5219767093658447,
+  "roi": [
+    17,
+    247,
+    461,
+    333
+  ],
+  "fps": 30.0,
+  "total_frames_analyzed": 9,
+  "frames_with_detections": 5,
+  "results": [
+    {
+      "frame_idx": 0,
+      "timestamp": 0.0,
+      "predictions": [],
+      "roi_size": "461x333"
+    },
+    {
+      "frame_idx": 30,
+      "timestamp": 1.0,
+      "predictions": [
+        {
+          "label": "fork",
+          "confidence": 0.3695696294307709,
+          "bbox": [
+            0,
+            286,
+            30,
+            332
+          ]
+        }
+      ],
+      "roi_size": "461x333"
+    },
+    {
+      "frame_idx": 60,
+      "timestamp": 2.0,
+      "predictions": [
+        {
+          "label": "clock",
+          "confidence": 0.47103577852249146,
+          "bbox": [
+            217,
+            65,
+            308,
+            179
+          ]
+        }
+      ],
+      "roi_size": "461x333"
+    },
+    {
+      "frame_idx": 90,
+      "timestamp": 3.0,
+      "predictions": [
+        {
+          "label": "car",
+          "confidence": 0.7761742472648621,
+          "bbox": [
+            12,
+            27,
+            457,
+            307
+          ]
+        }
+      ],
+      "roi_size": "461x333"
+    },
+    {
+      "frame_idx": 120,
+      "timestamp": 4.0,
+      "predictions": [],
+      "roi_size": "461x333"
+    },
+    {
+      "frame_idx": 150,
+      "timestamp": 5.0,
+      "predictions": [
+        {
+          "label": "clock",
+          "confidence": 0.8342040181159973,
+          "bbox": [
+            264,
+            0,
+            459,
+            326
+          ]
+        }
+      ],
+      "roi_size": "461x333"
+    },
+    {
+      "frame_idx": 180,
+      "timestamp": 6.0,
+      "predictions": [
+        {
+          "label": "car",
+          "confidence": 0.31562748551368713,
+          "bbox": [
+            0,
+            11,
+            461,
+            316
+          ]
+        }
+      ],
+      "roi_size": "461x333"
+    },
+    {
+      "frame_idx": 210,
+      "timestamp": 7.0,
+      "predictions": [],
+      "roi_size": "461x333"
+    },
+    {
+      "frame_idx": 240,
+      "timestamp": 8.0,
+      "predictions": [],
+      "roi_size": "461x333"
+    }
+  ]
+}

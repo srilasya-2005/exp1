@@ -1,0 +1,18 @@
+Frame 0 (Time: 0.00s):
+  No objects detected
+
+Frame 30 (Time: 1.00s):
+  No objects detected
+
+Frame 60 (Time: 2.00s):
+  1. dog: 0.3619 [33,25,353,360]
+
+Frame 90 (Time: 3.00s):
+  1. dog: 0.4328 [16,9,347,370]
+
+Frame 120 (Time: 4.00s):
+  No objects detected
+
+Frame 150 (Time: 5.00s):
+  1. dog: 0.3245 [10,14,341,378]
+

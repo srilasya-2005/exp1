@@ -1,0 +1,40 @@
+COMPREHENSIVE VIDEO ANALYSIS RESULTS
+==================================================
+
+Analysis Date: 2025-08-31 00:28:24
+Video: Video.mp4
+ROI: (17, 247, 461, 333)
+Analysis Time: 2.52 seconds
+FPS: 30.0
+Total Frames Analyzed: 9
+Frames with Detections: 5
+
+DETAILED FRAME ANALYSIS:
+==================================================
+
+Frame 0 (Time: 0.00s):
+  No objects detected
+
+Frame 30 (Time: 1.00s):
+  1. fork: 0.3696 [0,286,30,332]
+
+Frame 60 (Time: 2.00s):
+  1. clock: 0.4710 [217,65,308,179]
+
+Frame 90 (Time: 3.00s):
+  1. car: 0.7762 [12,27,457,307]
+
+Frame 120 (Time: 4.00s):
+  No objects detected
+
+Frame 150 (Time: 5.00s):
+  1. clock: 0.8342 [264,0,459,326]
+
+Frame 180 (Time: 6.00s):
+  1. car: 0.3156 [0,11,461,316]
+
+Frame 210 (Time: 7.00s):
+  No objects detected
+
+Frame 240 (Time: 8.00s):
+  No objects detected
